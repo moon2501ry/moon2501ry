@@ -20,7 +20,7 @@
 
 ___
 ### About Me:
-&emsp;Student at the Federal Institute of Sergipe (IFS) in the Integrated Technical Course in Computer Maintenance and Support. Independent developer of small-scale applications and software with over 3 years of experience, using several tools, including programming languages ​​such as Python, Go, Lua, C++ and GML; and some libraries and work environments, such as FastAPI, Pygame, and Selenium.
+&emsp;Student at the Federal Institute of Sergipe (IFS) in the Integrated Technical Course in Computer Maintenance and Support. Independent developer of small-scale applications and software with over 4 years of experience, using several tools, including programming languages ​​such as Python, Go, Lua, C++ and GML; and some libraries and work environments, such as FastAPI, Pygame, and Selenium.
 - #### Hard Skils:
   ![Technologies](https://go-skill-icons.vercel.app/api/icons?i=go,lua,py,cpp,fastapi,pygame,selenium)
 - #### Desktop:
