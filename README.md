@@ -24,7 +24,7 @@ ___
 - #### Hard Skils:
   ![Technologies](https://go-skill-icons.vercel.app/api/icons?i=go,lua,py,cpp,fastapi,pygame,selenium)
 - #### Desktop:
-  ![Desktop](https://go-skill-icons.vercel.app/api/icons?i=linux,vscode,bash,i3,debian,mint)
+  ![Desktop](https://go-skill-icons.vercel.app/api/icons?i=linux,vscode,bash,kde,fedora)
 ___
 ### Events
 &emsp;Participated in events related to Computer Science, Software Development, and Multimedia Design, mainly taught by IFS - Itabaiana Campus.
